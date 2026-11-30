@@ -1,0 +1,13 @@
+*.dll
+*.so
+*.dylib
+*.o
+*.exe
+__pycache__/
+.pytest_cache/
+*.dat
+*.bak
+*.tmp
+*.log
+!data/.gitkeep
+build/
